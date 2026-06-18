@@ -1,0 +1,34 @@
+{
+  "solicitudes": [
+    {
+      "title": "Fallo en servidor de base de datos",
+      "description": "El servidor PostgreSQL de desarrollo no responde a las conexiones entrantes.",
+      "requester": "Carlos Mendoza",
+      "category": "TI",
+      "priority": "CRITICA",
+      "status": "PENDIENTE",
+      "lastChangeDate": "2026-06-18T06:06:05.661Z",
+      "id": "1"
+    },
+    {
+      "title": "Solicitud de nueva laptop",
+      "description": "Se solicita renovación de equipo para el diseñador UI Senior por cumplimiento de ciclo.",
+      "requester": "Ana Gómez",
+      "category": "COMPRAS",
+      "priority": "MEDIA",
+      "status": "EN_REVISION",
+      "lastChangeDate": "2026-06-18T06:05:35.302Z",
+      "id": "2"
+    },
+    {
+      "title": "Inconvenientes con la VPN",
+      "description": "No puedo conectarme por más que la contraseña es correcta",
+      "requester": "Thalia Pizarro",
+      "category": "TI",
+      "priority": "BAJA",
+      "status": "PENDIENTE",
+      "lastChangeDate": "2026-06-18T06:05:19.499Z",
+      "id": "G_BBxOL"
+    }
+  ]
+}
